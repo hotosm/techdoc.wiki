@@ -7,7 +7,7 @@ The sections below show a progression of diagrams and information. It usually ma
 Architecture is a collaboration activity where the architect leads the discussion, facilitating a team to consensus. The architecture products referenced below are for 
 
 ## Solution User Diagram
-The first diagram to create is the solution user diagram, which identifies all the roles using the application along with the key activities they will be performing. It is a way for an architect to understand enough of the application functionality to design the architecture. It also provides a simple, single view for anyone to understand application usage. 
+The first diagram to create is the solution user diagram, which identifies all the roles using the application along with the key activities they will be performing. It is a way for an architect to understand enough of the application functionality to design the architecture. It also provides a simple, single view for anyone to understand application usage. If there are existing requirements, the architect can review those and use them to validate their understanding of the architecture. If there are not any, it is a quick and easy diagram to create to gather enough requirements for the application to be successful at designing the architecture.
 
 On a solution user diagram, each user role is depicted using a labeled box. The word role here does not refer to an authentication role within an application, but a logical description of the role of an end user. Then, the key activities the user will perform using the system are listed in the box. Like this:
 |  Manager  |
@@ -19,7 +19,11 @@ You can actually do these "diagrams" in almost anything (including markup). We c
 More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/solution-user-diagram-for-rapid-scoping/).
 
 ## Conceptual View
-Next, you should create a conceptual view. This is a "presentation-friendly" view of the architecture. It trades off precision and completeness for accuracy. It provides a very high-level view of the architecture. It is a simple "swimlaned" diagram with architecture tiers. We create these in LibreOffice.
+Next, you should create a conceptual view. This is a "presentation-friendly" view of the architecture. It trades off precision and completeness for accuracy. It provides a very high-level view of the architecture. It is a simple "swim-laned" boxes and lines diagram with architecture tiers. The diagram contains 5 tiers:
+* The first tier is the users from the solution user diagram above. Sometimes you can aggregate multiple roles into a single user because they all use the architecture the same, but they should at least map to those.
+* The second tier represents the "channel" used to access the solution. Some examples of channels are phones, web browsers, and desktop applications. 
+* The 3 remaining tiers contain the technical components of the solution. The middle tier is usually reserved for integration platforms used to connect other systems, leaving the column closes to the users for components the users directly interact with, and the last column for back-end components that are part of the solution, but not used directly by the end users. 
+We create these in LibreOffice.
 <img src="images/Tasking%20Manager%20Solution%20User.png" width="75%"/><br/>
 More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/solution-user-diagram-for-rapid-scoping/).
 
