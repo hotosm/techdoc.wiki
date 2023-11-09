@@ -76,8 +76,24 @@ While narrative is not the best way to document an architecture, there is some a
 
 ### Decisions
 
+
 ### Risks
+As solution architecture choices are made, each one has the potential to present risks. For the purposes of solution architecture, a risk is a decision that could potentially have a bad outcome. **For example, if I select an open-source component with a very inactive community, there is risk that the component will at some point stop being supported.**
+
+Risks can be project-related ("we may not get this completed in time") or production-related ("once this is up and running in our production environment something might go wrong").
+
+We quantify risks by looking at the likelihood of the bad outcome happening and the impact if that outcome were to happen.
+
+HOT tracks risks for each project and for the overall architecture in TBD.
+
+When we log a risk, we identify the following:
+* **Risk.** A statement of the risk. *The Wizbang component is owned by a commercial company so may be un-open-sourced at some point.*
+* **Impact.** What bad will happen if that risk happens. *A new component would need to be developed to read the unique format it uses to save data.*
+* **Severity.** How bad would it be if this happened: negligible, marginal, critical, catastrophic. *Critical*
+* **Likelihood** How possible is it that this happens: rare, unlikely, possible, likely, certain. *Possible*
+* **Response** Explanation of how this risk will be handled. Common approaches are: Acceptance, Mitigation, Monitoring/Preparation. *Possible*
 
 
-(This process is based on an open version of the [Wittij People-Centric Architecture Method](https://wittij.com/todo).)
+
+(This process is based of the Wittij People-Centric Architecture Method and references some articles on their site.)
 
