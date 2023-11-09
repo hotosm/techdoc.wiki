@@ -14,7 +14,7 @@ On a solution user diagram, each user role is depicted using a labeled box. The 
 |-----------|
 | - Sends Emails<br/>- Reads Reports<br>- Watches Cat Videos|
 
-You can actually do these "diagrams" in almost anything (including markup). We create these in LibreOffice. Here is an example:
+You can actually do these "diagrams" in almost anything (including markup). We create these in LibreOffice. Here is an example:<br>
 <img src="images/Tasking%20Manager%20Solution%20User.png" width="75%"/><br/>
 More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/solution-user-diagram-for-rapid-scoping/).
 
