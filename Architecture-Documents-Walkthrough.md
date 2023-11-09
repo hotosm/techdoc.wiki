@@ -7,7 +7,14 @@ The sections below show a progression of diagrams and information. It usually ma
 Architecture is a collaboration activity where the architect leads the discussion, facilitating a team to consensus. The architecture products referenced below are for 
 
 ## Solution User Diagram
-The first diagram to create is the solution user diagram, which identifies all the roles using the application along with the key activities they will be performing. It is a way for an architect to understand enough of the application functionality to design the architecture. It also provides a simple, single view for anyone to understand application usage. We create these in LibreOffice. Here is an example:
+The first diagram to create is the solution user diagram, which identifies all the roles using the application along with the key activities they will be performing. It is a way for an architect to understand enough of the application functionality to design the architecture. It also provides a simple, single view for anyone to understand application usage. 
+
+On a solution user diagram, each user role is depicted using a labeled box. The word role here does not refer to an authentication role within an application, but a logical description of the role of an end user. Then, the key activities the user will perform using the system are listed in the box. Like this:
+|  Manager  |
+|-----------|
+| - Sends Emails<nr/>- Reads Reports<br>- Watches Cat Videos|
+
+We create these in LibreOffice. Here is an example:
 <img src="images/Tasking%20Manager%20Solution%20User.png" width="75%"/><br/>
 More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/solution-user-diagram-for-rapid-scoping/).
 
@@ -17,7 +24,11 @@ Next, you should create a conceptual view. This is a "presentation-friendly" vie
 More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/solution-user-diagram-for-rapid-scoping/).
 
 ## Information Flow
-Next, you should create a conceptual view. This is a "presentation-friendly" view of the architecture. It trades off precision and completeness for accuracy. It provides a very high-level view of the architecture. It is a simple "swimlaned" diagram with architecture tiers. We create these in LibreOffice.
+Onto the information flow! Architecture diagrams are much easier to follow if you create separate static and dynamic views. A dynamic view, like the information flow, shows the movement of data through the diagram. This diagram is intentionally called an *information* flow and not a *data* flow, because is should be at a high enough level that the information flowing is described in high-level, easy to understand terms va. any details about the data elements themselves.
+TBD Diagram Reference
+More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/solution-user-diagram-for-rapid-scoping/).
+
+## Component Model
 <img src="images/Tasking%20Manager%20Solution%20User.png" width="75%"/><br/>
 More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/solution-user-diagram-for-rapid-scoping/).
 
