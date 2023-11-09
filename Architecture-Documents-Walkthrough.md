@@ -18,7 +18,7 @@ Before we dig in, let's remind ourselves of the value of design:
 ## Solution User Diagram
 The first diagram to create is the solution user diagram, which identifies all the roles using the application along with the key activities they will be performing. It is a way for an architect to understand enough of the application functionality to design the architecture. It also provides a simple, single view for anyone to understand application usage. If there are existing requirements, the architect can review those and use them to validate their understanding of the architecture. If there are not any, it is a quick and easy diagram to create to gather enough requirements for the application to be successful at designing the architecture.
 
-On a solution user diagram, each user role is depicted using a labeled box. The word role here does not refer to an authentication role within an application, but a logical description of the role of an end user. Then, the key activities the user will perform using the system are listed in the box. Like this:
+On a solution user diagram, each user role is depicted using a labeled box. The word role here does not refer to an authentication role within an application, but a logical description of the role of an end user. Then, the key activities the user will perform using the system are listed in the box. Like this:<br/> 
 |  Manager  |
 |-----------|
 | - Sends Emails<br/>- Reads Reports<br>- Watches Cat Videos|
@@ -46,10 +46,10 @@ Each rectangular box is called a component. In the UML notation, a flow can be i
 
 A dotted line with an arrow indicates the direction of information flow between any two components.
 
-The label on the line provides a high-level description of the information that is flowing. In formal UML, the line would also have a "<<flow>>" stereotype on the label. Since we are *only* showing flows on the diagram, we leave that off to keep it simple. The label should not describe technical details of the information transfer (we have other diagrams for that), but the nature of the information, e.g. "accounts."
+The label on the line provides a high-level description of the information that is flowing. In formal UML, the line would also have a "<<flow>>" stereotype on the label. Since we are *only* showing flows on the diagram, we leave that off to keep it simple. The label should not describe technical details of the information transfer (we have other diagrams for that), but the nature of the information, e.g. "accounts." We create these using LibreOffice and the UML Elements extension. Here is an example:<br/>
 
 TBD Diagram Reference Goes Here
-You can learn more about UML and information flow construct by googling or find guidance on creating an Information Flow diagram in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/information-flow-diagram).
+You can learn more about UML and information flow construct by googling or read the guidance on creating an Information Flow diagram in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/information-flow-diagram).
 
 ## Component Model
 The component model is the most technical diagram produced at the solution level. (There will be other, lower level-diagrams done as part of [more detailed design](/hotosm/techdoc/wiki#design-documentation). A component model is another standard diagram in the Unified Modeling Language (UML). It is for capturing a static view of the architecture and shows the key components in the architecture and how they are all wired together. It can be used for lower levels of the architecture, but we use it here to capture components at the solution level.
@@ -61,6 +61,7 @@ The component model is the most technical diagram produced at the solution level
 |<img src="images/RequiredInterface.png"/>|**Required Interface.** This is added to a component to show that the component requires another component to provide a specific interface for it to operate. On our architecture diagrams, those U-connectors will connect to the required interfaces above. Since a complex diagram sometimes gets messy with so manu U's, we sometimes can also just connect a line from a component to a required interface on another connector.|
 |<img src="images/Note.png"/> |**Note.** These are pretty self-explanatory! Use to capture questions when "in progress" or important details when done, but get worried if you have lots of notes on the diagram - it may mean you are using the wrong diagram. Most of what you need to communicate here should fit in the other diagram shapes.|
 |<img src="images/Dependency.png"/>|A dotted arrow indicates that the component where the arrow originates is dependent on the component to which the arrow terminates.|
+We create these using LibreOffice and the UML Elements extension. Here is an example:<br/>
  
 <img src="images/Tasking%20Manager%20Component.png" width="75%"/><br/>
 More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/uml-component-diagram).
