@@ -30,7 +30,7 @@ You can select the links below to learn more about each documentation type, or f
 | Area | Description | Example Visual Documentation | Example Narrative Documentation |
 |------|-------------|------------------------------|---------------------------------|
 | Data Design | Design for the data stored by a solution | - Conceptual Data Model<br> - Logical Data Model | - Data Dictionary |
-| Integration Design | Designs for the integration between components of the solution | - Sequence Diagrams<br> - [Information Flow](https://wittij.com/information-flow-diagram/) | - Interface Specifications|
+| Integration Design | Designs for the integration between components of the solution | - Sequence Diagrams<br> - Information Flow | - Interface Specifications|
 | Component Design | Designs for the components of the solution | - Activity/Flow Diagrams<br> - Class Diagrams<br> - Data Design | - “Fit-for-purpose” Design |
 
 ### Code-Level Documentation
