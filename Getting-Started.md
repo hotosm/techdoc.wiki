@@ -1,5 +1,5 @@
 # Getting Started with HOT Technical Documentation
-The brief version. For more details, check out the HOT documentation [landing page](home.md).
+The brief version. For more details, check out the HOT documentation [landing page](Home).
 
 ## Technical Documentation as an Analysis Tool
 The kinds of documentation we are creating are not just "court reporting," but should be used as tools to think through and collaborate on the solution. Then, as a bonus for everyone, when the thinking and collaborating is done we also have a document for posterity, the future, and anyone who was not "in the room where it happened."
