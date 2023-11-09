@@ -52,7 +52,7 @@ TBD Diagram Reference Goes Here
 More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/solution-user-diagram-for-rapid-scoping/).
 
 ## Component Model
-The component model is the most technical diagram produced at the solution level. There will be other, lower level-diagrams done as part of component design.  
+The component model is the most technical diagram produced at the solution level. There will be other, lower level-diagrams done as part of [more detailed design](/wiki#design-documentation).  
 <img src="images/Tasking%20Manager%20Component.png" width="75%"/><br/>
 More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/solution-user-diagram-for-rapid-scoping/).
 
