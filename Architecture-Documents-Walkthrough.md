@@ -68,7 +68,15 @@ We create these using LibreOffice and the UML Elements extension. Here is an exa
 <img src="images/Tasking%20Manager%20Component.png" width="75%"/><br/>
 More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/uml-component-diagram).
 
+## The Rest...
+While narrative is not the best way to document an architecture, there is some additional narrative information worth capturing beyond the diagrams when designing and documenting an architecture.
 
+### Assumptions
+
+
+### Decisions
+
+### Risks
 
 
 (This process is based on an open version of the [Wittij People-Centric Architecture Method](https://wittij.com/todo).)
