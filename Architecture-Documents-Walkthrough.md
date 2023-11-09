@@ -39,7 +39,7 @@ More guidance on creating a Solution User diagram can be found in this article [
 ## Information Flow
 Onto the information flow! Architecture diagrams are much easier to follow if you create separate static and dynamic views. A dynamic view, like the information flow, shows the movement of data through the diagram. This diagram is intentionally called an *information* flow and not a *data* flow, because is should be at a high enough level that the information flowing is described in high-level, easy to understand terms vs. any details about the data elements themselves.
 The information flow diagram uses a [Unified Modeling Language (UML)](https://www.uml.org/what-is-uml.htm) construct called an information flow to show the flow of information between components in the solution.
-It looks like this:
+It looks like this:<br/>
 <img src="images/Information%20Flow%20Excerpt.png" width="50%"/><br/>
 
 Each rectangular box is called a component. In the UML notation, a flow can be identified between any two items (components, classes, objects, nodes, etc.), but we keep things simple and focus on architecturally significant components. In this case, we use it to identify any places in the architecture where information "rests." It may be the system of record for the information or a temporary storage location. See the caveats below about information hubs!
