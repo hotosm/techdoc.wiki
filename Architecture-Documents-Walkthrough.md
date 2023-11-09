@@ -15,7 +15,8 @@ Before we dig in, let's remind ourselves of the value of design:
 * Enables early identification of risks and issues, which drives better decisions.
 * Saves money! Resolving issues on paper is less expensive.
 
-## Solution User Diagram
+## The Diagrams
+### Solution User Diagram
 The first diagram to create is the solution user diagram, which identifies all the roles using the application along with the key activities they will be performing. It is a way for an architect to understand enough of the application functionality to design the architecture. It also provides a simple, single view for anyone to understand application usage. If there are existing requirements, the architect can review those and use them to validate their understanding of the architecture. If there are not any, it is a quick and easy diagram to create to gather enough requirements for the application to be successful at designing the architecture.
 
 On a solution user diagram, each user role is depicted using a labeled box. The word role here does not refer to an authentication role within an application, but a logical description of the role of an end user. Then, the key activities the user will perform using the system are listed in the box. Like this:<br/> 
@@ -27,7 +28,7 @@ You can actually create these "diagrams" in almost anything - including, as you 
 <img src="images/Tasking%20Manager%20Solution%20User.png" width="75%"/><br/>
 More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/solution-user-diagram-for-rapid-scoping/).
 
-## Conceptual View
+### Conceptual View
 Next, you should create a conceptual view. This is a "presentation-friendly" view of the architecture. It trades off precision and completeness for accuracy. It provides a very high-level view of the architecture. It is a simple "swim-laned" boxes and lines diagram with architecture tiers. The diagram contains 5 tiers:
 * The first tier is the users from the solution user diagram above. Sometimes you can aggregate multiple roles into a single user because they all use the architecture the same, but they should at least map to those.
 * The second tier represents the "channel" used to access the solution. Some examples of channels are phones, web browsers, and desktop applications. 
@@ -36,7 +37,7 @@ We create these in LibreOffice. Here is an example:<br>
 <img src="images/Tasking%20Manager%20Conceptual.png" width="75%"/><br/>
 More guidance on creating a Solution User diagram can be found in this article [Master the Conceptual Solution Architecture Diagram](https://wittij.com/conceptual-solution-architecture-diagram/).
 
-## Information Flow
+### Information Flow
 Onto the information flow! Architecture diagrams are much easier to follow if you create separate static and dynamic views. A dynamic view, like the information flow, shows the movement of data through the diagram. This diagram is intentionally called an *information* flow and not a *data* flow, because is should be at a high enough level that the information flowing is described in high-level, easy to understand terms vs. any details about the data elements themselves.
 The information flow diagram uses a [Unified Modeling Language (UML)](https://www.uml.org/what-is-uml.htm) construct called an information flow to show the flow of information between components in the solution.
 It looks like this:<br/>
@@ -51,7 +52,7 @@ The label on the line provides a high-level description of the information that 
 TBD Diagram Reference Goes Here
 You can learn more about UML and information flow construct by googling or read the guidance on creating an Information Flow diagram in this article [Information Flow Diagram: Go with the Flow](https://wittij.com/information-flow-diagram).
 
-## Component Model
+### Component Model
 The component model is the most technical diagram produced at the solution level. (There will be other, lower level-diagrams done as part of [more detailed design](/hotosm/techdoc/wiki#design-documentation). A component model is another standard diagram in the Unified Modeling Language (UML). It is for capturing a static view of the architecture and shows the key components in the architecture and how they are all wired together. It can be used for lower levels of the architecture, but we use it here to capture components at the solution level.
 
 | Shape | Description |
