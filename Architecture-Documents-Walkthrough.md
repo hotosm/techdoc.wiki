@@ -23,8 +23,8 @@ Next, you should create a conceptual view. This is a "presentation-friendly" vie
 * The first tier is the users from the solution user diagram above. Sometimes you can aggregate multiple roles into a single user because they all use the architecture the same, but they should at least map to those.
 * The second tier represents the "channel" used to access the solution. Some examples of channels are phones, web browsers, and desktop applications. 
 * The 3 remaining tiers contain the technical components of the solution. The middle tier is usually reserved for integration platforms used to connect other systems, leaving the column closes to the users for components the users directly interact with, and the last column for back-end components that are part of the solution, but not used directly by the end users. 
-We create these in LibreOffice.
-<img src="images/Tasking%20Manager%20Solution%20User.png" width="75%"/><br/>
+We create these in LibreOffice. Here is an example:<br>
+<img src="images/Tasking%20Manager%20Conceptual%20View.png" width="75%"/><br/>
 More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/solution-user-diagram-for-rapid-scoping/).
 
 ## Information Flow
