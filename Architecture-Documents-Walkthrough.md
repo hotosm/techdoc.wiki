@@ -46,6 +46,7 @@ It looks like this:<br/>
 Each rectangular box is called a component. In the UML notation, a flow can be identified between any two items (components, classes, objects, nodes, etc.). We use it to identify any places in the architecture where information is stored, like the system of record for the information or a temporary storage location. A dotted line with an arrow indicates the direction of information flow between any two components. The label on the line provides a high-level description of the information that is flowing. The label should not describe the technical details of the information transfer, but the nature of the information, e.g. "coordinates." We create these using LibreOffice and the UML Elements extension. Here is an example:<br/>
 
 TBD Diagram Reference Goes Here
+
 You can learn more about UML and information flow construct by googling or read the guidance on creating an Information Flow diagram in this article [Information Flow Diagram: Go with the Flow](https://wittij.com/information-flow-diagram).
 
 ### Component Model
