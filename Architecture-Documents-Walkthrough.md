@@ -56,7 +56,7 @@ The component model is the most technical diagram produced at the solution level
 
 | Shape | Description |
 |-------|-------------|
-|<img src="images/Component.png"/>||
+|<img src="images/Component.png" width="10%"/>||
 |<img src="images/Lollipop.png"/>||
 |<img src="images/Note.png"/>||
 |<img src="images/RequiredInterface.png"/>||
