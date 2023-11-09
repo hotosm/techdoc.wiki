@@ -4,7 +4,16 @@ This provides a step-by-step overview of the architecture documentation process.
 
 The sections below show a progression of diagrams and information. It usually makes sense to start at the top and work your way down, but you will likely find that as you dig in and think through the architecture, it is helpful to start drafting all of them so you can put what you learn where it belongs.
 
-Architecture is a collaboration activity where the architect leads the discussion, facilitating a team to consensus. The architecture products referenced below are for 
+Architecture is a collaboration activity where the architect leads the discussion, facilitating a team to consensus. The architecture products referenced below are for guiding that collaboration.
+
+## Benefits of Solution Architecture
+Before we dig in, let's remind ourselves of the value of design:
+* Provides an iterative approach for you (and collaborators) to think through the design.
+* Ensures everyone is on the same page early and keeps everyone on the same page. Avoid late-in-the-game Whattabouts?
+* Streamlines processes - marketing, “buy in,” and approval by providing a clear, shared vision of the architecture.
+* Drives understanding down the person-chain. People not in the initial design discussions and people arriving later to the party.
+* Enables early identification of risks and issues, which drives better decisions.
+* Saves money! Resolving issues on paper is less expensive.
 
 ## Solution User Diagram
 The first diagram to create is the solution user diagram, which identifies all the roles using the application along with the key activities they will be performing. It is a way for an architect to understand enough of the application functionality to design the architecture. It also provides a simple, single view for anyone to understand application usage. If there are existing requirements, the architect can review those and use them to validate their understanding of the architecture. If there are not any, it is a quick and easy diagram to create to gather enough requirements for the application to be successful at designing the architecture.
