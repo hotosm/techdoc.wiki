@@ -49,12 +49,21 @@ A dotted line with an arrow indicates the direction of information flow between 
 The label on the line provides a high-level description of the information that is flowing. In formal UML, the line would also have a "<<flow>>" stereotype on the label. Since we are *only* showing flows on the diagram, we leave that off to keep it simple. The label should not describe technical details of the information transfer (we have other diagrams for that), but the nature of the information, e.g. "accounts."
 
 TBD Diagram Reference Goes Here
-You can learn more about UML and information flow construct by googling or find guidance on creating a Information Flow diagram in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/information-flow-diagram).
+You can learn more about UML and information flow construct by googling or find guidance on creating an Information Flow diagram in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/information-flow-diagram).
 
 ## Component Model
-The component model is the most technical diagram produced at the solution level. There will be other, lower level-diagrams done as part of [more detailed design](/hotosm/techdoc/wiki#design-documentation).  
+The component model is the most technical diagram produced at the solution level. (There will be other, lower level-diagrams done as part of [more detailed design](/hotosm/techdoc/wiki#design-documentation). A component model is another standard diagram in the Unified Modeling Language (UML). It is for capturing a static view of the architecture and shows the key components in the architecture and how they are all wired together. It can be used for lower levels of the architecture, but we use it here to capture components at the solution level.
+
+| Shape | Description |
+|-------|-------------|
+|<img src="images/Component"/>||
+|<img src="images/Component"/>||
+|<img src="images/Component"/>||
+|<img src="images/Component"/>||
+|<img src="images/Component"/>||
+ 
 <img src="images/Tasking%20Manager%20Component.png" width="75%"/><br/>
-More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/solution-user-diagram-for-rapid-scoping/).
+More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/uml-component-diagram).
 
 
 
