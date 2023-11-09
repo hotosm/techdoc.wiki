@@ -19,7 +19,7 @@ The landscape of documentation for HIT can be divided into two broad categories:
 ## Technical Design Documentation
 
 ### Architecture Design Documentation
-You can select the links below to learn more about each documentation type, or follow our [architecture documentation walkthrough](architecture_docs_walkthrough.md) for a step by step.
+You can select the links below to learn more about each documentation type, or follow our [architecture documentation walkthrough](Architecture-Documents-Walkthrough) for a step by step.
 | Area | Description | Example Visual Documentation | Example Narrative Documentation |
 |------|-------------|------------------------------|---------------------------------|
 | Ecosystem Architecture | High-level overview of all the solutions within the HOT architecture ecosystem | - Block Diagram<br> - [Information Flow](https://wittij.com/information-flow-diagram/)| - Overlay Narrative |
