@@ -84,7 +84,7 @@ What? A bad decision? Yes. Often other factors force an architect to make a bad 
 
 HOT tracks decisions for each project and for the overall architecture in TBD.
 
-The guidance for capturing a decision can be found in the decision log template.
+The guidance for capturing a decision can be found in the [decision log template](https://github.com/hotosm/techdoc/blob/main/decisions/_Architecture_Decision_Template.md).
 
 
 ### Risks
