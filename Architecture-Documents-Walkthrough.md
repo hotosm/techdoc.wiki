@@ -56,7 +56,7 @@ The component model is the most technical diagram produced at the solution level
 
 | Shape | Description |
 |-------|-------------|
-|<img src="images/Component.png" width="50%"/>|**Component.** You use the component shape to represent architecturally significant components in the scope of the architecture represented by the diagram. The icon in the upper right identifies the box as a component. It is labeled with a logical name and classified using a logical type (aka. “stereotype”), like "service".​|
+|<img src="images/Component.png"/>|**Component.** You use the component shape to represent architecturally significant components in the scope of the architecture represented by the diagram. The icon in the upper right identifies the box as a component. It is labeled with a logical name and classified using a logical type (aka. “stereotype”), like "service".​|
 |<img src="images/Lollipop.png" width="50%"/>||
 |<img src="images/Note.png" width="50%"/> ||
 |<img src="images/RequiredInterface.png" width="50%"/>||
