@@ -61,6 +61,7 @@ The component model is the most technical diagram produced at the solution level
 |<img src="images/RequiredInterface.png"/>|**Required Interface.** This is added to a component to show that the component requires another component to provide a specific interface for it to operate. On our architecture diagrams, those U-connectors will connect to the required interfaces above. Since a complex diagram sometimes gets messy with so manu U's, we sometimes can also just connect a line from a component to a required interface on another connector.|
 |<img src="images/Note.png"/> |**Note.** These are pretty self-explanatory! Use to capture questions when "in progress" or important details when done, but get worried if you have lots of notes on the diagram - it may mean you are using the wrong diagram. Most of what you need to communicate here should fit in the other diagram shapes.|
 |<img src="images/Dependency.png"/>|A dotted arrow indicates that the component where the arrow originates is dependent on the component to which the arrow terminates.|
+
 We create these using LibreOffice and the UML Elements extension. Here is an example:<br/>
  
 <img src="images/Tasking%20Manager%20Component.png" width="75%"/><br/>
