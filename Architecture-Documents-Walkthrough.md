@@ -68,9 +68,23 @@ More guidance on creating a Solution User diagram can be found in this article [
 While narrative is not the best way to document an architecture, there is some additional narrative information worth capturing beyond the diagrams when designing and documenting an architecture.
 
 ### Assumptions
+Sometimes, assumptions are needed to close gaps where solution details are not yet fully known in order to complete the design. This can include constraints that are in place ("Component must use Postgres for data storage"), dependencies ("Back End upgrade project must complete before this will work"), or even decision unknowns ("Assuming the latest version of Chrome will work with this, but will need a POC to confirm."). 
 
+HOT tracks assumptions for each project and for the overall architecture in TBD.
 
 ### Decisions
+An architecture decision log captures the key decisions made while designing an architecture. They include the reasoning that led to the decision as well. 
+
+At the same time, lots of narrative isn't useful, so you should only capture an architecture decision when necessary. You can tell a decision is necessary if:
+* It took analysis and debate to determine the right decision
+* It won't otherwise be clear from the rest of the architecture that this decision was made
+* It is a bad decision
+
+What? A bad decision? Yes. Often other factors force an architect to make a bad decision. You especially want to track bad decisions, because than you can fix them in the future. The most common reasons for making a bad decision, behind not putting appropriate thought into the decision, are not enough time, not enough money, or a gap in the capability of a component of the architeture.
+
+HOT tracks decisions for each project and for the overall architecture in TBD.
+
+The guidance for capturing a decision can be found in the decision log template.
 
 
 ### Risks
