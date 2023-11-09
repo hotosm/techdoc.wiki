@@ -10,6 +10,7 @@ The sections below show a progression of diagrams and information. It usually ma
 
 ## Solution User Diagram
 The first diagram to create is the solution user diagram, which identifies all the roles using the application along with the key activities they will be performing. It is a way for an architect to understand enough of the application functionality to design the architecture. It also provides a simple, single view for anyone to understand application usage.
+<img src="images/Tasking%20Manager%20Component.png" width="255">
 ![](images/Tasking%20Manager%20Component.png)
 
 
