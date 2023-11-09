@@ -93,7 +93,7 @@ When we log a risk, we identify the following:
 * **Likelihood** How possible is it that this happens: rare, unlikely, possible, likely, certain. *Possible*
 * **Response** Explanation of how this risk will be handled. Common approaches are: Acceptance, Mitigation, Monitoring/Preparation. *Possible*
 
-
+More guidance on risk, how to detect it, and how to record it can be found in this series of articles [Leveraging Risk for Solution Architecture](https://wittij.com/leveraging-risk-for-solution-architecture/).
 
 (This process is based of the Wittij People-Centric Architecture Method and references some articles on their site.)
 
