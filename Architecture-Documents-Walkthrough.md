@@ -49,7 +49,7 @@ A dotted line with an arrow indicates the direction of information flow between 
 The label on the line provides a high-level description of the information that is flowing. In formal UML, the line would also have a "<<flow>>" stereotype on the label. Since we are *only* showing flows on the diagram, we leave that off to keep it simple. The label should not describe technical details of the information transfer (we have other diagrams for that), but the nature of the information, e.g. "accounts."
 
 TBD Diagram Reference Goes Here
-More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/solution-user-diagram-for-rapid-scoping/).
+You can learn more about UML and information flow construct by googling or find guidance on creating a Information Flow diagram in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/information-flow-diagram).
 
 ## Component Model
 The component model is the most technical diagram produced at the solution level. There will be other, lower level-diagrams done as part of [more detailed design](/hotosm/techdoc/wiki#design-documentation).  
