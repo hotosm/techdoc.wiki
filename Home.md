@@ -1,7 +1,7 @@
 # HOT Technical Documentation Wiki
 This is the Wiki for the HOT Documentation project. Here you will find guidance on creating documentation for any of the HOT projects.
 
-Don't want to learn, just eager to dive in. Here is how you [get started](getting_started_tech_docs.md).
+Don't want to learn, just eager to dive in? Here is how you [get started](getting_started_tech_docs.md).
 
 The landscape of documentation for HIT can be divided into two broad categories:
 * [**Functional Design Documentation**](#functional-design-documentation): Describes what a solution does. 
