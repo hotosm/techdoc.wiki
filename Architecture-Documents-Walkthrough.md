@@ -56,11 +56,11 @@ The component model is the most technical diagram produced at the solution level
 
 | Shape | Description |
 |-------|-------------|
-|<img src="images/Component.png" width="10%"/>||
-|<img src="images/Lollipop.png"/>||
-|<img src="images/Note.png"/>||
-|<img src="images/RequiredInterface.png"/>||
-|<img src="images/Dependency.png"/>||
+|<img src="images/Component.png" width="50%"/>||
+|<img src="images/Lollipop.png" width="50%"/>||
+|<img src="images/Note.png"/> width="50%"||
+|<img src="images/RequiredInterface.png" width="50%"/>||
+|<img src="images/Dependency.png" width="50%"/>||
  
 <img src="images/Tasking%20Manager%20Component.png" width="75%"/><br/>
 More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/uml-component-diagram).
