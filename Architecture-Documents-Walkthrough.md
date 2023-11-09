@@ -59,8 +59,8 @@ The component model is the most technical diagram produced at the solution level
 |<img src="images/Component.png"/>|**Component.** You use the component shape to represent architecturally significant components in the scope of the architecture represented by the diagram. The icon in the upper right identifies the box as a component. It is labeled with a logical name and classified using a logical type (aka. “stereotype”), like "service".​|
 |<img src="images/Lollipop.png"/>|**Provided Interface.** This connects to a component to signify an interface provided by that component for other components to consume. The label indicates the capability provided by that interface. On a this level of a diagram where we label the connector with the protocol used to interact with that component, like REST or RPC. |
 |<img src="images/RequiredInterface.png"/>|**Required Interface.** This is added to a component to show that the component requires another component to provide a specific interface for it to operate. On our architecture diagrams, those U-connectors will connect to the required interfaces above. Since a complex diagram sometimes gets messy with so manu U's, we sometimes can also just connect a line from a component to a required interface on another connector.|
-|<img src="images/Note.png"/> ||
-|<img src="images/Dependency.png"/>||
+|<img src="images/Note.png"/> |**Note.** These are pretty self-explanatory! Use to capture questions when "in progress" or important details when done, but get worried if you have lots of notes on the diagram - it may mean you are using the wrong diagram. Most of what you need to communicate here should fit in the other diagram shapes.|
+|<img src="images/Dependency.png"/>|A dotted arrow indicates that the component where the arrow originates is dependent on the component to which the arrow terminates.|
  
 <img src="images/Tasking%20Manager%20Component.png" width="75%"/><br/>
 More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/uml-component-diagram).
