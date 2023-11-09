@@ -28,8 +28,18 @@ We create these in LibreOffice. Here is an example:<br>
 More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/solution-user-diagram-for-rapid-scoping/).
 
 ## Information Flow
-Onto the information flow! Architecture diagrams are much easier to follow if you create separate static and dynamic views. A dynamic view, like the information flow, shows the movement of data through the diagram. This diagram is intentionally called an *information* flow and not a *data* flow, because is should be at a high enough level that the information flowing is described in high-level, easy to understand terms va. any details about the data elements themselves.
-TBD Diagram Reference
+Onto the information flow! Architecture diagrams are much easier to follow if you create separate static and dynamic views. A dynamic view, like the information flow, shows the movement of data through the diagram. This diagram is intentionally called an *information* flow and not a *data* flow, because is should be at a high enough level that the information flowing is described in high-level, easy to understand terms vs. any details about the data elements themselves.
+The information flow diagram uses a [Unified Modeling Language (UML)](https://www.uml.org/what-is-uml.htm) construct called an information flow to show the flow of information between components in the solution.
+It looks like this:
+![](images/Information%20Flow%20Excerpt.png)
+
+Each rectangular box is called a component. In the UML notation, a flow can be identified between any two items (components, classes, objects, nodes, etc.), but we keep things simple and focus on architecturally significant components. In this case, we use it to identify any places in the architecture where information "rests." It may be the system of record for the information or a temporary storage location. See the caveats below about information hubs!
+
+A dotted line with an arrow indicates the direction of information flow between any two components.
+
+The label on the line provides a high-level description of the information that is flowing. In formal UML, the line would also have a "<<flow>>" stereotype on the label. Since we are *only* showing flows on the diagram, we leave that off to keep it simple. The label should not describe technical details of the information transfer (we have other diagrams for that), but the nature of the information, e.g. "accounts."
+
+TBD Diagram Reference Goes Here
 More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/solution-user-diagram-for-rapid-scoping/).
 
 ## Component Model
