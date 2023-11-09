@@ -22,16 +22,16 @@ The landscape of documentation for HIT can be divided into two broad categories:
 You can select the links below to learn more about each documentation type, or follow our [architecture documentation walkthrough](Architecture-Documents-Walkthrough) for a step by step. This process is based on an open version of the [Wittij People-Centric Architecture Method](https://wittij.com/todo).
 | Area | Description | Example Visual Documentation | Example Narrative Documentation |
 |------|-------------|------------------------------|---------------------------------|
-| Ecosystem Architecture | High-level overview of all the solutions within the HOT architecture ecosystem | - Block Diagram<br> - [Information Flow](https://wittij.com/information-flow-diagram/)| - Overlay Narrative |
-| Solution Scope | Conceptual level architecture of a specific solution (e.g. Tasking Manager) | - [Solution User View](https://wittij.com/solution-user-diagram-for-rapid-scoping/)<br> - [Conceptual Architecture](https://wittij.com/conceptual-solution-architecture-diagram/)| |
-| Solution Design | Logical level architecture of a specific solution (e.g. Tasking Manager) | - [Solution User View](https://wittij.com/solution-user-diagram-for-rapid-scoping/)<br> - [Conceptual Architecture](https://wittij.com/conceptual-solution-architecture-diagram/)<br> - [Information Flow](https://wittij.com/information-flow-diagram/)<br> - [Component Model](https://wittij.com/uml-component-diagram/) |- [Risks](https://wittij.com/solution-architecture-risk-register/)<br> - Assumptions<br> - [Decisions](https://wittij.com/solution-architecture-decisions/)|
+| Ecosystem Architecture | High-level overview of all the solutions within the HOT architecture ecosystem | - Block Diagram<br> - Information Flow - Overlay Narrative |
+| Solution Scope | Conceptual level architecture of a specific solution (e.g. Tasking Manager) | - Solution User View<br> - Conceptual Architecture| |
+| Solution Design | Logical level architecture of a specific solution (e.g. Tasking Manager) | - Solution User View<br> - Conceptual Architecture<br> - Information Flow<br> - Component Model |- Risks<br> - Assumptions<br> - Decisions|
 
 ### Design Documentation
 | Area | Description | Example Visual Documentation | Example Narrative Documentation |
 |------|-------------|------------------------------|---------------------------------|
 | Data Design | Design for the data stored by a solution | - Conceptual Data Model<br> - Logical Data Model | - Data Dictionary |
 | Integration Design | Designs for the integration between components of the solution | - Sequence Diagrams<br> - [Information Flow](https://wittij.com/information-flow-diagram/) | - Interface Specifications|
-| Component Design | Designs for the components of the solution | - [Activity/Flow Diagrams](https://wittij.com/uml-activity-diagram/)<br> - Class Diagrams<br> - Data Design | - “Fit-for-purpose” Design |
+| Component Design | Designs for the components of the solution | - Activity/Flow Diagrams<br> - Class Diagrams<br> - Data Design | - “Fit-for-purpose” Design |
 
 ### Code-Level Documentation
 TBD
