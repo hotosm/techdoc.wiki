@@ -57,10 +57,10 @@ The component model is the most technical diagram produced at the solution level
 | Shape | Description |
 |-------|-------------|
 |<img src="images/Component.png"/>|**Component.** You use the component shape to represent architecturally significant components in the scope of the architecture represented by the diagram. The icon in the upper right identifies the box as a component. It is labeled with a logical name and classified using a logical type (aka. “stereotype”), like "service".​|
-|<img src="images/Lollipop.png" width="50%"/>||
-|<img src="images/Note.png" width="50%"/> ||
-|<img src="images/RequiredInterface.png" width="50%"/>||
-|<img src="images/Dependency.png" width="50%"/>||
+|<img src="images/Lollipop.png"/>|**Provided Interface.** This connects to a component to signify an interface provided by that component for other components to consume. The label indicates the capability provided by that interface. On a this level of a diagram where we label the connector with the protocol used to interact with that component, like REST or RPC. |
+|<img src="images/Note.png"/> ||
+|<img src="images/RequiredInterface.png"/>||
+|<img src="images/Dependency.png"/>||
  
 <img src="images/Tasking%20Manager%20Component.png" width="75%"/><br/>
 More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/uml-component-diagram).
