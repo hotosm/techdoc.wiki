@@ -35,7 +35,7 @@ Next, you should create a conceptual view. This is a "presentation-friendly" vie
 * The 3 remaining tiers contain the technical components of the solution. The middle tier is usually reserved for integration platforms used to connect other systems, leaving the column closes to the users for components the users directly interact with, and the last column for back-end components that are part of the solution, but not used directly by the end users. 
 We create these in LibreOffice. Here is an example:<br>
 <img src="images/Tasking%20Manager%20Conceptual.png" width="75%"/><br/>
-More guidance on creating a Solution User diagram can be found in this article [Master the Conceptual Solution Architecture Diagram](https://wittij.com/conceptual-solution-architecture-diagram/).
+More guidance on creating a Conceptual View can be found in this article [Master the Conceptual Solution Architecture Diagram](https://wittij.com/conceptual-solution-architecture-diagram/).
 
 ### Information Flow
 Onto the information flow! Architecture diagrams are much easier to follow if you create separate static and dynamic views. A dynamic view, like the information flow, shows the movement of data through the diagram. This diagram is intentionally called an *information* flow and not a *data* flow, because is should be at a high enough level that the information flowing is described in high-level, easy to understand terms vs. any details about the data elements themselves.
