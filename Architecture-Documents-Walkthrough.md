@@ -63,7 +63,7 @@ The component model is the most technical diagram produced at the solution level
 We create these using LibreOffice and the UML Elements extension. Here is an example:<br/>
  
 <img src="images/Tasking%20Manager%20Component.png" width="75%"/><br/>
-More guidance on creating a Solution User diagram can be found in this article [Solution User Diagram for Rapid Scoping](https://wittij.com/uml-component-diagram).
+More guidance on creating a Solution User diagram can be found in this article [UML Component Diagram: Embrace the Boxes, Lines, and Lollipops](https://wittij.com/uml-component-diagram/).
 
 ## The Rest...
 While narrative is not the best way to document an architecture, there is some additional narrative information worth capturing beyond the diagrams when designing and documenting an architecture.
@@ -106,5 +106,5 @@ When we log a risk, we identify the following:
 
 More guidance on risk, how to detect it, and how to record it can be found in this series of articles [Leveraging Risk for Solution Architecture](https://wittij.com/leveraging-risk-for-solution-architecture/).
 
-(This process is based of the Wittij People-Centric Architecture Method and references some articles on their site.)
+(This process is based of the Wittij People-Centric Architecture Method and references some articles on their [site](https://wittij.com).)
 
