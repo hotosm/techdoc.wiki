@@ -106,5 +106,5 @@ When we log a risk, we identify the following:
 
 More guidance on risk, how to detect it, and how to record it can be found in this series of articles [Leveraging Risk for Solution Architecture](https://wittij.com/leveraging-risk-for-solution-architecture/).
 
-(This process is based of the Wittij People-Centric Architecture Method and references some articles on their [site](https://wittij.com).)
+(This process is based of the Wittij People-Centric Architecture Method and references some articles on their site.)
 
