@@ -37,6 +37,8 @@ More guidance coming soon...<br/>
 
 ### Code-Level Documentation
 More guidance coming soon...<br/>
+| Area | Description | Example Visual Documentation | Example Narrative Documentation |
+|------|-------------|------------------------------|---------------------------------|
 | Datastore Docs | - Data Model (Physical) | *Ideally 2-Way sync between physical model and implementation* |
 | API Documentation| Design for the data stored by a solution | n/a | *Ideally Generated from Code Comments* |
 | Module / Class Documentation | Design for the data stored by a solution | - Visual Navigation | *Ideally Generated from Code Comments* |
