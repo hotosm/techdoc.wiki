@@ -8,6 +8,7 @@ The landscape of documentation for HIT can be divided into two broad categories:
 * [**Technical Design Documentation**](#technical-design-documentation): Describes how the solution does it. Technical design documentation can be broken down into [Architecture Design Documentation](#architecture-design-documentation), [Design Documentation](#design-documentation), and [Code-Level Design-Documentation](code-level-documentation)
 
 ## Functional Design Documentation
+:bookmark: More guidance coming soon...<br/>
 | Area | Description | Example Types of Documentation |
 |------|-------------|------------------------|
 | Scoping | High-level overview of the functionality for a solution, component, or change | - Features |
@@ -28,7 +29,7 @@ You can select the links below to learn more about each documentation type, or f
 | Solution Design | Logical level architecture of a specific solution (e.g. Tasking Manager) | - Solution User View<br> - Conceptual Architecture<br> - Information Flow<br> - Component Model |- Risks<br> - Assumptions<br> - Decisions|
 
 ### Design Documentation
-More guidance coming soon...<br/>
+:bookmark: More guidance coming soon...<br/>
 | Area | Description | Example Visual Documentation | Example Narrative Documentation |
 |------|-------------|------------------------------|---------------------------------|
 | Data Design | Design for the data stored by a solution | - Conceptual Data Model<br> - Logical Data Model | - Data Dictionary |
@@ -36,7 +37,7 @@ More guidance coming soon...<br/>
 | Component Design | Designs for the components of the solution | - Activity/Flow Diagrams<br> - Class Diagrams<br> - Data Design | - “Fit-for-purpose” Design |
 
 ### Code-Level Documentation
-More guidance coming soon...<br/>
+:bookmark: More guidance coming soon...<br/>
 | Area | Description | Example Visual Documentation | Notes |
 |------|-------------|------------------------------|---------------------------------|
 | Datastore Docs | Details of the data structure storing the data | - Data Model (Physical) | *Ideally 2-Way sync between physical model and implementation* |
