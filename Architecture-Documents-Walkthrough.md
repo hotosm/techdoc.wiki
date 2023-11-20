@@ -83,9 +83,11 @@ At the same time, lots of narrative isn't useful, so you should only capture an 
 
 What? A bad decision? Yes. Often other factors force an architect to make a bad decision. You especially want to track bad decisions, because than you can fix them in the future. The most common reasons for making a bad decision, behind not putting appropriate thought into the decision, are not enough time, not enough money, or a gap in the capability of a component of the architeture.
 
-HOT tracks decisions for each project and for the overall architecture in TBD.
+HOT tracks decisions for each project and for the overall architecture in [this architecture decisions register](https://github.com/hotosm/techdoc/blob/main/decisions).
 
-The guidance for capturing a decision can be found in the [decision log template](https://github.com/hotosm/techdoc/blob/main/decisions/_Architecture_Decision_Template.md).
+One markdown file is created for each decision.
+
+Guidance for capturing a decision can be found in the [decision log template](https://github.com/hotosm/techdoc/blob/main/decisions/_Architecture_Decision_Template.md).
 
 
 ### Risks
@@ -95,7 +97,9 @@ Risks can be project-related ("we may not get this completed in time") or produc
 
 We quantify risks by looking at the likelihood of the bad outcome happening and the impact if that outcome were to happen.
 
-HOT tracks risks for each project and for the overall architecture in TBD.
+HOT tracks decisions for each project and for the overall architecture in [this risks folder](https://github.com/hotosm/techdoc/blob/main/risks).
+
+One markdown file is created for each risk.
 
 When we log a risk, we identify the following:
 * **Risk.** A statement of the risk. *The Wizbang component is owned by a commercial company so may be un-open-sourced at some point.*
@@ -103,6 +107,8 @@ When we log a risk, we identify the following:
 * **Severity.** How bad would it be if this happened: negligible, marginal, critical, catastrophic. *Critical*
 * **Likelihood** How possible is it that this happens: rare, unlikely, possible, likely, certain. *Possible*
 * **Response** Explanation of how this risk will be handled. Common approaches are: Acceptance, Mitigation, Monitoring/Preparation. *Possible*
+
+The template (and guidance) for capturing a decision can be found in the [risk template](https://github.com/hotosm/techdoc/blob/main/decisions/_Architecture_Risk_Template.md).
 
 More guidance on risk, how to detect it, and how to record it can be found in this series of articles [Leveraging Risk for Solution Architecture](https://wittij.com/leveraging-risk-for-solution-architecture/).
 
