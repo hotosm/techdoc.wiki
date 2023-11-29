@@ -7,7 +7,7 @@ The landscape of documentation for HIT can be divided into two broad categories:
 * [**Functional Design Documentation**](#functional-design-documentation): Describes what a solution does. 
 * [**Technical Design Documentation**](#technical-design-documentation): Describes how the solution does it. Technical design documentation can be broken down into [Architecture Design Documentation](#architecture-design-documentation), [Design Documentation](#design-documentation), and [Code-Level Design-Documentation](code-level-documentation)
 
-There is also a [recommended folder structure](folder-structure) for technical documentation.
+There is also a [recommended folder structure](Recommended Folder Structure) for technical documentation.
 
 ## Functional Design Documentation
 :bookmark: More guidance coming soon...<br/>
