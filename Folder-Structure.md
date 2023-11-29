@@ -4,7 +4,7 @@ This is the recommended folder structure for HOT projects. It follows the taxono
   - :file_folder: **user**. End-user documentation.
   - :file_folder: **dev**. Documentation on development process and environment setup. Anything to help developers develop!
   - :file_folder: **admin**. Documentation on system administration.
-  - :file_folder: *system*. Documentation on the system itself.
+  - :file_folder: **system**. Documentation on the system itself.
     - :file_folder: **functional**. Functional category of documentation (see full taxonomy for details). Describes functional aspects of the solution.
     - :file_folder: **technical** Technical category of documentation (see full taxonomy for details). Describes technical aspects of the solution.
       - :file_folder: **architecture**. Solution architecture. A "README.MD" file should tie all diagrams together and make them easy for user to navigate.
