@@ -4,14 +4,17 @@ Here are overviews of how to create HOT architecture documentation using LibreOf
 
 # Solution User View 
 The first and most critical view for describing an architecture is one that clarifies who is using the solution and what they are using it for. Knowing who and what is usually enough for an architect to design a solution without having detailed requirements and if detailed requirements exist it is a great way for the architect to summarize the details at a level useful to design the architecture.
+
 [PDF](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Solution%20User%20Diagram%20How%20To.pdf) [ODT](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Solution%20User%20Diagram%20How%20To.odt)
 
 # Conceptual Diagram 
-A presentation pretty version of the architecture is needed to present proposed architectures to a broad audience. This need a conceptual depiction of the solution architecture that is accurate enough to ensure everyone is on the same page but pretty enough for a presentation. It is also useful to establish agreement on the architecture at a conceptual level before digging into more details. 
+A presentation pretty version of the architecture is needed to present proposed architectures to a broad audience. This need a conceptual depiction of the solution architecture that is accurate enough to ensure everyone is on the same page but pretty enough for a presentation. It is also useful to establish agreement on the architecture at a conceptual level before digging into more details.
+ 
 [PDF](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Conceptual%20Diagram%20How%20To.pdf) [ODT](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Conceptual%20Diagram%20How%20To.odt)
 
 # Information Flow 
 A data flow view is a "go-to" for most architects. This is a simplified approach for capturing information flow between architecturally significant components. This, which shows the movement of information, and the next diagram (Component) which shows the static connectivity of components, together capture the logical level of a solution architecture.
+
 [PDF](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Information%20Flow%20How%20To.pdf) [ODT](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Information%20Flow%20How%20To.odt)
 
 # Component Model
