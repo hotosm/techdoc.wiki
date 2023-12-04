@@ -18,4 +18,6 @@ A data flow view is a "go-to" for most architects. This is a simplified approach
 [PDF](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Information%20Flow%20How%20To.pdf) [ODT](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Information%20Flow%20How%20To.odt)
 
 # Component Model
-Coming Soon...
+This is the most technical of the diagrams we create at the solution architecture level. It shows the key components of the solution and how they are connected. It does not show data movement but shows static connectivity. Any component that offers an interface for other components has a connector labeled with the connection protocol. Basically, the components that utilize that interface connect to it!
+
+[PDF](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Component%20Diagram%20How%20To.pdf) [ODT](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Component%20Diagram%20How%20To.odt)
