@@ -13,8 +13,8 @@ There is also a [recommended folder structure](Recommended%20Folder%20Structure)
 :bookmark: More guidance coming soon...<br/>
 | Area | Description | Example Types of Documentation |
 |------|-------------|------------------------|
-| Scoping | High-level overview of the functionality for a solution, component, or change | - Features<br> - [Solution User View](Architecture-Documents-Walkthrough#solution-user-diagram) |
-| Functionality | Narrative descriptions of functionality to be delivered | - Stories<br> - Use Cases
+| Scoping | High-level overview of the functionality for a solution, component, or change | - [Features](https://scaledagileframework.com/features-and-capabilities/)<br> - [Solution User View](Architecture-Documents-Walkthrough#solution-user-diagram) |
+| Functionality | Narrative descriptions of functionality to be delivered | - [Stories](https://scaledagileframework.com/story/)<br> - Use Cases
 | Interface Design | Visual assistance to ensure solution matches intent | - Wireframes<br> - "Camera Ready" Art<br> - Annotated Screenshots |
 | Acceptance | Details for ensuring intent of functionality is implemented | - Requirements<br> - Acceptance Criteria |
 
