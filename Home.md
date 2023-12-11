@@ -46,3 +46,11 @@ You can select the links below to learn more about each documentation type, or f
 | API Documentation| Details for using API's provided by the solution | n/a | *Ideally Generated from Code Comments* |
 | Module / Class Documentation | Details on the implementation of modules and classes | - Visual Navigation<br/>- Class Diagrams | *Ideally Generated from Code Comments* |
 | Code Comments | Contextual guidance within the code for developers | n/a | **The cornerstone of execution design documentation! ** |
+'
+## Additional Learning!
+Here are some additional sources to improve your technical documentation skills!
+* UML. https://www.guru99.com/uml-tutorial.html
+* UML Class Diagrams. https://www.edx.org/learn/software-engineering/ku-leuven-uml-class-diagrams-for-software-engineering
+* Entity Relationship Diagram. https://www.edx.org/learn/relational-databases/university-of-maryland-baltimore-county-relational-database-design
+
+
