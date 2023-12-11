@@ -27,7 +27,7 @@ You can select the links below to learn more about each documentation type, or f
 | Area | Description | Example Visual Documentation | Example Narrative Documentation |
 |------|-------------|------------------------------|---------------------------------|
 | Ecosystem Architecture | High-level overview of all the solutions within the HOT architecture ecosystem | - Block Diagram<br> - Information Flow - Overlay Narrative |
-| Solution Scope | Conceptual level architecture of a specific solution (e.g. Tasking Manager) | - Solution User View<br> - Conceptual Architecture| |
+| Solution Scope | Conceptual level architecture of a specific solution (e.g. Tasking Manager) | - [Solution User View](Architecture-Documents-Walkthrough#solution-user-diagram)<br> - [Conceptual Architecture](Architecture-Documents-Walkthrough#conceptual-view)| |
 | Solution Design | Logical level architecture of a specific solution (e.g. Tasking Manager) | - Solution User View<br> - Conceptual Architecture<br> - Information Flow<br> - Component Model |- Risks<br> - Assumptions<br> - Decisions|
 
 ### Design Documentation
