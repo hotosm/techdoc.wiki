@@ -48,9 +48,21 @@ You can select the links below to learn more about each documentation type, or f
 | Code Comments | Contextual guidance within the code for developers | n/a | **The cornerstone of execution design documentation! ** |
 '
 ## Additional Learning!
-Here are some additional sources to improve your technical documentation skills!
-* UML. https://www.guru99.com/uml-tutorial.html
-* UML Class Diagrams. https://www.edx.org/learn/software-engineering/ku-leuven-uml-class-diagrams-for-software-engineering
-* Entity Relationship Diagram. https://www.edx.org/learn/relational-databases/university-of-maryland-baltimore-county-relational-database-design
+Here are some additional (free) sources if you want to dig in and improve your technical documentation skills!
+* UML 
+  * https://www.guru99.com/uml-tutorial.html
+  * https://www.freecodecamp.org/news/uml-diagrams-full-course/
+  * https://www.uml-diagrams.org/index-examples.html
+  * https://cs.nyu.edu/~jcf/classes/g22.2440-001_sp09/handouts/UMLBasics.pdf
+  * https://archive.org/details/schaums_outline_of_uml-0077107411/page/n5/mode/2up
+* UML Class Diagrams. 
+  * https://www.edx.org/learn/software-engineering/ku-leuven-uml-class-diagrams-for-software-engineering
+* Entity Relationship Diagram. 
+  * https://www.edx.org/learn/relational-databases/university-of-maryland-baltimore-county-relational-database-design
+* Visual Paradigm UML Samples. 
+  * https://circle.visual-paradigm.com/diagram-examples
+* General
+  * https://agilemodeling.com/
+
 
 
