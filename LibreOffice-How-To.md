@@ -23,7 +23,7 @@ This is the most technical of the diagrams we create at the solution architectur
 [PDF](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Component%20Diagram%20How%20To.pdf) [ODT](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Component%20Diagram%20How%20To.odt)
 
 # Activity Diagram
-While this is not one of the "core four" we use for all solution level architecture, UML Activity Diagram notation is a very effective way to show either component logic, processing flows, or how users engage with technology components. It shows the flow of *activities* (vs. the flow of information that the information flow diagram shows).
+While this is not one of the "core four" we use for all solution-level architecture, UML Activity Diagram notation is a very effective way to show either component logic, processing flows, or how users engage with technology components. It shows the flow of *activities* (vs. the flow of information that the information flow diagram shows). You can also learn more [here](https://wittij.com/uml-activity-diagram).
 
 [PDF](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Activity%20Diagram%20How%20To.pdf) [ODT](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Activity%20Diagram%20How%20To.odt)
 
