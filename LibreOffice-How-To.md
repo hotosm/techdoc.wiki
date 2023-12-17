@@ -21,3 +21,9 @@ A data flow view is a "go-to" for most architects. This is a simplified approach
 This is the most technical of the diagrams we create at the solution architecture level. It shows the key components of the solution and how they are connected. It does not show data movement but shows static connectivity. Any component that offers an interface for other components has a connector labeled with the connection protocol. Basically, the components that utilize that interface connect to it!
 
 [PDF](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Component%20Diagram%20How%20To.pdf) [ODT](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Component%20Diagram%20How%20To.odt)
+
+# Activity Diagram
+While this is not one of the "core four" we use for all solution level architecture, UML Activity Diagram notation is a very effective way to show either component logic, processing flows, or how users engage with technology components. It shows the flow of *activities* (vs. the flow of information that the information flow diagram shows).
+
+[PDF](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Activity%20Diagram%20How%20To.pdf) [ODT](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Activity%20Diagram%20How%20To.odt)
+
