@@ -55,6 +55,7 @@ Here are some additional (free) sources if you want to dig in and improve your t
   * https://www.uml-diagrams.org/index-examples.html
   * https://cs.nyu.edu/~jcf/classes/g22.2440-001_sp09/handouts/UMLBasics.pdf
   * https://archive.org/details/schaums_outline_of_uml-0077107411/page/n5/mode/2up
+  * https://www.coursera.org/learn/software-engineering-modeling-software-systems-using-uml
 * UML Class Diagrams. 
   * https://www.edx.org/learn/software-engineering/ku-leuven-uml-class-diagrams-for-software-engineering
 * Data Modeling / Entity Relationship Diagram
