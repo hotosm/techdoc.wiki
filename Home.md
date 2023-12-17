@@ -3,7 +3,7 @@ This is the Wiki for the HOT Documentation project. Here you will find guidance 
 
 Don't want to learn, just eager to dive in? Here is how you [get started](Getting-Started) :rocket:.
 
-<img src="https://github.com/hotosm/techdoc/blob/main/instructions/HOT_Tech_Doc_Overview.png)" width="90%"/><br/>
+<img src="https://github.com/hotosm/techdoc/blob/main/instructions/HOT_Tech_Doc_Overview.png" width="90%"/><br/>
 
 The landscape of documentation for HIT can be divided into two broad categories:
 * [**Functional Design Documentation**](#functional-design-documentation): Describes what a solution does. 
