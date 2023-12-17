@@ -57,7 +57,8 @@ Here are some additional (free) sources if you want to dig in and improve your t
   * https://archive.org/details/schaums_outline_of_uml-0077107411/page/n5/mode/2up
 * UML Class Diagrams. 
   * https://www.edx.org/learn/software-engineering/ku-leuven-uml-class-diagrams-for-software-engineering
-* Entity Relationship Diagram. 
+* Data Modeling / Entity Relationship Diagram
+  * https://online.stanford.edu/courses/soe-ydatabases0003-databases-modeling-and-theory
   * https://www.edx.org/learn/relational-databases/university-of-maryland-baltimore-county-relational-database-design
 * Visual Paradigm UML Samples. 
   * https://circle.visual-paradigm.com/diagram-examples
