@@ -5,7 +5,7 @@ Don't want to learn, just eager to dive in? Here is how you [get started](Gettin
 
 <img src="https://github.com/hotosm/techdoc/blob/main/instructions/HOT_Tech_Doc_Overview.png" width="90%"/><br/>
 
-The landscape of documentation for HIT can be divided into two broad categories:
+The landscape of documentation for HOT can be divided into two broad categories:
 * [**Functional Design Documentation**](#functional-design-documentation): Describes what a solution does. 
 * [**Technical Design Documentation**](#technical-design-documentation): Describes how the solution does it. Technical design documentation can be broken down into [Architecture Design Documentation](#architecture-design-documentation), [Design Documentation](#design-documentation), and [Code-Level Design-Documentation](code-level-documentation)
 
