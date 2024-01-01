@@ -8,7 +8,7 @@ The first and most critical view for describing an architecture is one that clar
 [PDF](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Solution%20User%20Diagram%20How%20To.pdf) [ODT](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Solution%20User%20Diagram%20How%20To.odt)
 
 # Conceptual Diagram 
-A presentation pretty version of the architecture is needed to present proposed architectures to a broad audience. This need a conceptual depiction of the solution architecture that is accurate enough to ensure everyone is on the same page but pretty enough for a presentation. It is also useful to establish agreement on the architecture at a conceptual level before digging into more details.
+A presentation-pretty version of the architecture is needed to present proposed architectures to a broad audience. This needs a conceptual depiction of the solution architecture that is accurate enough to ensure everyone is on the same page but pretty enough for a presentation. It is also useful to establish agreement on the architecture at a conceptual level before digging into more details.
  
 [PDF](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Conceptual%20Diagram%20How%20To.pdf) [ODT](https://github.com/hotosm/techdoc/blob/main/instructions/LibreOffice%20Conceptual%20Diagram%20How%20To.odt)
 

@@ -4,13 +4,13 @@ This provides a step-by-step overview of the architecture documentation process.
 
 The sections below show a progression of diagrams and information. It usually makes sense to start at the top and work your way down, but you will likely find that as you dig in and think through the architecture, it is helpful to start drafting all of them so you can put what you learn where it belongs.
 
-Architecture is a collaboration activity where the architect leads the discussion, facilitating a team to consensus. The architecture products referenced below are for guiding that collaboration.
+Architecture is a collaboration activity where the architect leads the discussion, facilitating a team to reach a consensus. The architecture products referenced below are for guiding that collaboration.
 
 ## Benefits of Solution Architecture
 Before we dig in, let's remind ourselves of the value of design:
 * Provides an iterative approach for you (and collaborators) to think through the design.
-* Ensures everyone is on the same page early and keeps everyone on the same page. Avoid late-in-the-game Whattabouts?
-* Streamlines processes - marketing, “buy in,” and approval by providing a clear, shared vision of the architecture.
+* Ensures everyone is on the same page early and keeps everyone on the same page. Avoid late-in-the-game Whatabouts?
+* Streamlines processes - marketing, “buy in,” and approval - by providing a clear, shared vision of the architecture.
 * Drives understanding down the person-chain. People not in the initial design discussions and people arriving later to the party.
 * Enables early identification of risks and issues, which drives better decisions.
 * Saves money! Resolving issues on paper is less expensive.
@@ -45,7 +45,8 @@ It looks like this:<br/>
 
 Each rectangular box is called a component. In the UML notation, a flow can be identified between any two items (components, classes, objects, nodes, etc.). We use it to identify any places in the architecture where information is stored, like the system of record for the information or a temporary storage location. A dotted line with an arrow indicates the direction of information flow between any two components. The label on the line provides a high-level description of the information that is flowing. The label should not describe the technical details of the information transfer, but the nature of the information, e.g. "coordinates." We create these using LibreOffice and the UML Elements extension. Here is an example:<br/>
 
-TBD Diagram Reference Goes Here
+We create these in LibreOffice. Here is an example:<br>
+<img src="images/Tasking%20Manager%20Information%20Flow.png" width="75%"/><br/>
 
 You can learn more about UML and information flow construct by googling or read the guidance on creating an Information Flow diagram in this article [Information Flow Diagram: Go with the Flow](https://wittij.com/information-flow-diagram).
 
@@ -55,15 +56,15 @@ The component model is the most technical diagram produced at the solution level
 | Shape | Description |
 |-------|-------------|
 |<img src="images/Component.png"/>|**Component.** You use the component shape to represent architecturally significant components in the scope of the architecture represented by the diagram. The icon in the upper right identifies the box as a component. It is labeled with a logical name and classified using a logical type (aka. “stereotype”), like "service".​|
-|<img src="images/Lollipop.png"/>|**Provided Interface.** This connects to a component to signify an interface provided by that component for other components to consume. The label indicates the capability provided by that interface. On a this level of a diagram where we label the connector with the protocol used to interact with that component, like REST or RPC. |
-|<img src="images/RequiredInterface.png"/>|**Required Interface.** This is added to a component to show that the component requires another component to provide a specific interface for it to operate. On our architecture diagrams, those U-connectors will connect to the required interfaces above. Since a complex diagram sometimes gets messy with so manu U's, we sometimes can also just connect a line from a component to a required interface on another connector.|
+|<img src="images/Lollipop.png"/>|**Provided Interface.** This connects to a component to signify an interface provided by that component for other components to consume. The label indicates the capability provided by that interface. On this level of a diagram we label the connector with the protocol used to interact with that component, like REST or RPC. |
+|<img src="images/RequiredInterface.png"/>|**Required Interface.** This is added to a component to show that the component requires another component to provide a specific interface for it to operate. On our architecture diagrams, those U-connectors will connect to the required interfaces above. Since a complex diagram sometimes gets messy with so many U's, we sometimes can also just connect a line from a component to a required interface on another connector.|
 |<img src="images/Note.png"/> |**Note.** These are pretty self-explanatory! Use to capture questions when "in progress" or important details when done, but get worried if you have lots of notes on the diagram - it may mean you are using the wrong diagram. Most of what you need to communicate here should fit in the other diagram shapes.|
 |<img src="images/Dependency.png"/>|A dotted arrow indicates that the component where the arrow originates is dependent on the component to which the arrow terminates.|
 
 We create these using LibreOffice and the UML Elements extension. Here is an example:<br/>
  
 <img src="images/Tasking%20Manager%20Component.png" width="75%"/><br/>
-More guidance on creating a Solution User diagram can be found in this article [UML Component Diagram: Embrace the Boxes, Lines, and Lollipops](https://wittij.com/uml-component-diagram/).
+More guidance on creating a Component diagram can be found in this article [UML Component Diagram: Embrace the Boxes, Lines, and Lollipops](https://wittij.com/uml-component-diagram/).
 
 ## The Rest...
 While narrative is not the best way to document an architecture, there is some additional narrative information worth capturing beyond the diagrams when designing and documenting an architecture.
@@ -81,7 +82,7 @@ At the same time, lots of narrative isn't useful, so you should only capture an 
 * It won't otherwise be clear from the rest of the architecture that this decision was made
 * It is a bad decision
 
-What? A bad decision? Yes. Often other factors force an architect to make a bad decision. You especially want to track bad decisions, because than you can fix them in the future. The most common reasons for making a bad decision, behind not putting appropriate thought into the decision, are not enough time, not enough money, or a gap in the capability of a component of the architeture.
+What? A bad decision? Yes. Often, other factors force an architect to make a bad decision. You especially want to track bad decisions, because than you can fix them in the future. The most common reasons for making a bad decision, behind not putting appropriate thought into the decision, are not enough time, not enough money, or a gap in the capability of a component of the architecture.
 
 HOT tracks decisions for each project and for the overall architecture in [this architecture decisions register](https://github.com/hotosm/techdoc/blob/main/decisions).
 
